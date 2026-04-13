@@ -1,0 +1,8 @@
+{
+  "name": "claude-engineer",
+  "description": "Engineering buddy for Kotlin/Go backend development. Helps think through tasks, form positions on review comments, and debug — without writing code for you.",
+  "version": "1.0.0",
+  "author": {
+    "name": "sidnevart"
+  }
+}

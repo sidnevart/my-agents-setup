@@ -1,0 +1,8 @@
+{
+  "name": "claude-worker",
+  "description": "Autonomous development pipeline with human review gates. Runs spec → review → plan → breakdown → implementation → tests → review, stopping at each stage for approval.",
+  "version": "1.0.0",
+  "author": {
+    "name": "sidnevart"
+  }
+}

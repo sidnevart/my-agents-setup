@@ -1,0 +1,8 @@
+{
+  "name": "claude-onboard",
+  "description": "Codebase archaeologist. Explores a repo top-to-bottom and produces a structured map — architecture, entry points, flows, processes, ownership. Then answers questions against the map.",
+  "version": "1.0.0",
+  "author": {
+    "name": "sidnevart"
+  }
+}
