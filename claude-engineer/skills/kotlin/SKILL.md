@@ -1,3 +1,9 @@
+---
+name: kotlin
+description: Use when working with Kotlin backend code — naming conventions, coroutines, Spring Boot patterns, and anti-patterns to flag during review or planning
+version: 1.0.0
+---
+
 # Kotlin Backend Rules
 
 ## Naming

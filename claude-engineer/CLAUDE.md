@@ -38,5 +38,5 @@ Otherwise: nothing.
 - /explain — help me explain my solution to a reviewer
 
 ## Language rules
-- Kotlin: load rules/kotlin.md
-- Go: load rules/go.md
+- Kotlin: see skills/kotlin/SKILL.md — auto-loaded when working with Kotlin code
+- Go: see skills/go/SKILL.md — auto-loaded when working with Go code

@@ -1,3 +1,9 @@
+---
+name: go
+description: Use when working with Go backend code — naming conventions, error handling, goroutines, HTTP patterns, and anti-patterns to flag during review or planning
+version: 1.0.0
+---
+
 # Go Backend Rules
 
 ## Naming
