@@ -1,3 +1,7 @@
+---
+description: Hypotheses and direction for a bug or unexpected behavior
+---
+
 # /debug
 
 Paste the error or unexpected behavior + relevant code.

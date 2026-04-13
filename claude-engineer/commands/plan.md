@@ -1,3 +1,7 @@
+---
+description: Decompose and think through a task — no code
+---
+
 # /plan
 
 Paste a task description. Think through it with me — no code.

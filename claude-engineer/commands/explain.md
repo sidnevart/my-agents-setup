@@ -1,3 +1,7 @@
+---
+description: Draft an explanation for your reviewer in your own words
+---
+
 # /explain
 
 Paste the code or decision you need to explain.

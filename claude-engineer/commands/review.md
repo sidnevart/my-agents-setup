@@ -1,3 +1,7 @@
+---
+description: Parse a GitHub PR comment and form your position
+---
+
 # /review
 
 Paste the GitHub PR comment(s). Help me understand what the reviewer wants and form my own position.
