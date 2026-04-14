@@ -8,6 +8,7 @@ Reusable agent setups for backend engineers working in Kotlin and Go.
 | `claude-onboard` | Codebase explorer - builds a structured map, then Q&A |
 | `claude-worker` | Autonomous pipeline - spec -> plan -> code -> tests -> review with gates |
 | `codex-engineer` | Codex engineering buddy for Kotlin/Go planning, review comments, debug, and explanations |
+| `codex-learner` | Codex learning buddy - stay responsible for the task while Codex fills knowledge gaps |
 | `codex-onboard` | Codex codebase archaeologist for repo maps, process maps, and ownership signals |
 | `codex-worker` | Codex gated development pipeline - spec -> review -> plan -> breakdown -> implementation -> tests |
 
@@ -71,6 +72,7 @@ Current Codex bundles:
 
 ```text
 codex-engineer  commands: /plan /review /debug /explain
+codex-learner   commands: /learn /unstuck /review-solution /reflect
 codex-onboard   commands: /onboard /explore /process
 codex-worker    commands: /work /spec /breakdown /implement
 ```
@@ -86,6 +88,7 @@ Codex project artifacts use `.codex/` paths:
 
 Docs:
 - [codex-engineer/README.md](codex-engineer/README.md)
+- [codex-learner/README.md](codex-learner/README.md)
 - [codex-onboard/README.md](codex-onboard/README.md)
 - [codex-worker/README.md](codex-worker/README.md)
 
@@ -107,6 +110,18 @@ Because the bundles live at the repo root, a repo-local marketplace can point di
       "source": {
         "source": "local",
         "path": "./codex-engineer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "codex-learner",
+      "source": {
+        "source": "local",
+        "path": "./codex-learner"
       },
       "policy": {
         "installation": "AVAILABLE",

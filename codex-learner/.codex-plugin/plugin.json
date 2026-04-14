@@ -1,0 +1,35 @@
+{
+  "name": "codex-learner",
+  "version": "1.0.0",
+  "description": "Learning-first coding buddy. Helps you reason, fill knowledge gaps, and improve your own solution without taking over implementation.",
+  "author": {
+    "name": "sidnevart"
+  },
+  "keywords": [
+    "codex",
+    "learning",
+    "coaching",
+    "engineering",
+    "backend",
+    "review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Learner",
+    "shortDescription": "Learn while you stay responsible for the code",
+    "longDescription": "Use Codex Learner when you want to remain the primary engineer on a real task while Codex fills knowledge gaps, asks sharper questions, reviews your reasoning, and suggests improvements without taking over implementation.",
+    "developerName": "sidnevart",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Help me learn while I work through this task myself",
+      "I am stuck; give me hints without taking over",
+      "Review my solution and help me improve it"
+    ],
+    "brandColor": "#5B7C99",
+    "screenshots": []
+  }
+}
