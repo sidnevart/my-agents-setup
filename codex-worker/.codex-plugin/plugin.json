@@ -1,0 +1,37 @@
+{
+  "name": "codex-worker",
+  "version": "1.0.0",
+  "description": "Autonomous development pipeline with human review gates. Runs spec, review, plan, breakdown, implementation, tests, and self-review.",
+  "author": {
+    "name": "sidnevart"
+  },
+  "keywords": [
+    "codex",
+    "worker",
+    "pipeline",
+    "spec",
+    "planning",
+    "tests",
+    "review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Worker",
+    "shortDescription": "Run a gated spec-to-review development pipeline",
+    "longDescription": "Use Codex Worker for structured autonomous development with explicit human gates after spec, spec review, plan, breakdown, implementation, tests, test run, and self-review.",
+    "developerName": "sidnevart",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Run the gated worker pipeline for this task",
+      "Write a spec for this feature",
+      "Implement subtask 3 from the current plan"
+    ],
+    "brandColor": "#4F6A3A",
+    "screenshots": []
+  }
+}

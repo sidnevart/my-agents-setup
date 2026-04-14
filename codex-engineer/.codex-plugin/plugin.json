@@ -1,0 +1,36 @@
+{
+  "name": "codex-engineer",
+  "version": "1.0.0",
+  "description": "Engineering buddy for Kotlin/Go backend development. Helps think through tasks, form positions on review comments, and debug without writing code unless asked.",
+  "author": {
+    "name": "sidnevart"
+  },
+  "keywords": [
+    "codex",
+    "engineering",
+    "kotlin",
+    "go",
+    "backend",
+    "review",
+    "debug"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Engineer",
+    "shortDescription": "Think through Kotlin/Go backend tasks, reviews, and debugging",
+    "longDescription": "Use Codex Engineer as a Kotlin/Go backend engineering partner for planning, PR comment analysis, debugging direction, and reviewer explanations.",
+    "developerName": "sidnevart",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Think through this backend task with me",
+      "Review this PR comment and help form my position",
+      "Help debug this Kotlin or Go issue"
+    ],
+    "brandColor": "#2F6F5E",
+    "screenshots": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "codex-onboard",
+  "version": "1.0.0",
+  "description": "Codebase archaeologist. Explores a repo top-to-bottom, produces a structured map, and answers questions against the map without modifying code.",
+  "author": {
+    "name": "sidnevart"
+  },
+  "keywords": [
+    "codex",
+    "onboarding",
+    "codebase",
+    "architecture",
+    "process",
+    "ownership"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Onboard",
+    "shortDescription": "Map unfamiliar codebases, processes, and ownership",
+    "longDescription": "Use Codex Onboard to explore repository structure, entry points, key flows, operational processes, and ownership signals before switching into Q&A mode.",
+    "developerName": "sidnevart",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Onboard me to this repository",
+      "Explore the auth area",
+      "Map the deploy process"
+    ],
+    "brandColor": "#3F6B8A",
+    "screenshots": []
+  }
+}
